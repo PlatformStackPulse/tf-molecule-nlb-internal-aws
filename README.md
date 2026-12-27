@@ -23,7 +23,7 @@ Terraform molecule that provisions an **internal (private) Network Load Balancer
 
 ```hcl
 module "nlb_internal" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-nlb-internal-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-nlb-internal-aws.git?ref=v1.2.2"
 
   namespace = "eg"
   stage     = "prod"
